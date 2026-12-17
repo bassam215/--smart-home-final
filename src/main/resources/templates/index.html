@@ -593,7 +593,7 @@
         const condition = document.getElementById('ruleCondition');
         function refreshTrigger() {
           const type = trigger.value;
-          for (const [element, visible] of [[time,type==='TIME'],[threshold,type.startsWith('TEMP_')],[device,type==='DEVICE'],[event,type==='DEVICE']]) {
+          for (const [element, visible] of [ [time,type==='TIME'], [threshold,type.startsWith('TEMP_')], [device,type==='DEVICE'], [event,type==='DEVICE'] ]) {
             element.hidden = !visible;
             element.disabled = !visible;
             element.required = visible;
